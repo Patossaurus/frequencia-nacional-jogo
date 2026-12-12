@@ -6,25 +6,29 @@ Varginha, 1979. Uma carta sem assinatura oferece um emprego no subsolo de um sho
 
 ![A triagem: nove cartas na mesa e o carimbo descendo](fotos/triagem.jpg)
 
-## Baixar
+## Comprar
 
-**[Página de downloads](https://github.com/Patossaurus/frequencia-nacional-jogo/releases/latest)**
+À venda na **[itch.io](https://patossaur.itch.io/frequencia-nacional)**, para Windows e Mac.
 
-| Sistema | Baixe | Precisa de |
-|---|---|---|
-| **Windows** 10 ou 11 (64 bits) | [`Frequencia-Nacional-2.0.exe`](https://github.com/Patossaurus/frequencia-nacional-jogo/releases/download/v2.0/Frequencia-Nacional-2.0.exe) | nada: é só baixar e abrir |
-| **macOS** 12 ou mais novo | [`Frequencia-Nacional-2.0-macOS.zip`](https://github.com/Patossaurus/frequencia-nacional-jogo/releases/download/v2.0/Frequencia-Nacional-2.0-macOS.zip) | Mac com chip da Apple ou Intel |
+| Você paga | Leva |
+|---|---|
+| **US$ 5** | o jogo, versão 2.0, para Windows 10 e 11 (64 bits) e macOS 12 ou mais novo |
+| **US$ 7,90** | o jogo, as 89 ilustrações, as 5 músicas e os 74 efeitos sonoros |
+| **US$ 9,90** | tudo isso e o projeto Unity 6 completo |
+
+<a href="https://patossaur.itch.io/frequencia-nacional"><img src="https://img.shields.io/badge/comprar%20no%20itch.io%20%C2%B7%20US%24%205-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Comprar no itch.io por US$ 5"></a>
+
+A trilha sai de graça, separada do jogo: **[Frequência Nacional · a trilha](https://patossaur.itch.io/frequencia-nacional-trilha)**.
 
 ### Windows
-1. Baixe o `.exe` e dê dois cliques. É um arquivo só, com o jogo inteiro dentro.
+1. Baixe o `.exe` na itch.io e dê dois cliques. É um arquivo só, com o jogo inteiro dentro.
 2. Se aparecer **"O Windows protegeu o computador"**, clique em **Mais informações › Executar assim mesmo**. O aviso aparece porque o jogo não tem certificado pago de editor.
 3. Na primeira vez, uma janelinha *"Sintonizando o transmissor…"* prepara o jogo por alguns segundos. Depois ele abre direto.
 
 O jogo fica em `%LOCALAPPDATA%\FrequenciaNacional`. Para desinstalar, apague essa pasta e o `.exe`.
-Prefere sem instalação? Na página de downloads há também `Frequencia-Nacional-2.0-Windows.zip`: extraia tudo e abra `Frequencia Nacional.exe`.
 
 ### macOS
-1. Dê dois cliques no zip e abra **Frequência Nacional**.
+1. Baixe o zip na itch.io, dê dois cliques nele e abra **Frequência Nacional**.
 2. Na primeira vez o Mac diz que não pode verificar o desenvolvedor. Clique em **OK**, vá em **Ajustes do Sistema › Privacidade e Segurança**, desça até o aviso do Frequência Nacional e clique em **Abrir Mesmo Assim**. Daí em diante ele abre direto.
 
 ## Como se joga
@@ -52,4 +56,4 @@ Dá para jogar só com o mouse.
 ---
 
 Frequência Nacional é uma sátira. Organizações, pessoas e emissoras do jogo são fictícias.
-© Todos os direitos reservados. O jogo é gratuito para baixar e jogar; não é permitido redistribuir ou modificar os arquivos.
+© Todos os direitos reservados. Não é permitido redistribuir ou modificar os arquivos do jogo. Os pacotes de arte e som e do projeto Unity têm licença própria, que vem dentro de cada um.
