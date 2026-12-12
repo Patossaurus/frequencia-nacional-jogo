@@ -2,9 +2,9 @@
 
 **O Brasil não precisa ser conquistado pela força. Basta controlar o que ele acredita.**
 
-Você comanda uma organização secreta que começa com um transmissor velho num subsolo de Minas Gerais e quer terminar dona do sinal do país inteiro. Compre rádios e TVs, monte a grade de programação, desenvolva a Máquina de Influência e dispute os 27 estados com cinco organizações rivais que estão fazendo exatamente a mesma coisa. Tudo de dentro de uma sala cheia de tubos, fios e gente estranha que aparece pelo elevador.
+Varginha, 1979. Uma carta sem assinatura oferece um emprego no subsolo de um shopping: encarregado do correio da Rádio do Subsolo. Quem escreve para a rádio escreve para a organização. Separe as cartas dos ouvintes, suba de patente, compre rádios e TVs e dispute os 27 estados com cinco organizações rivais, tudo de dentro de uma sala cheia de tubos, fios e gente estranha que desce pelo elevador. E descubra quem está mesmo no comando.
 
-![A sala de controle, com Seu Nonato de visita](fotos/sala.jpg)
+![A triagem: nove cartas na mesa e o carimbo descendo](fotos/triagem.jpg)
 
 ## Baixar
 
@@ -12,8 +12,8 @@ Você comanda uma organização secreta que começa com um transmissor velho num
 
 | Sistema | Baixe | Precisa de |
 |---|---|---|
-| **Windows** 10 ou 11 (64 bits) | [`Frequencia-Nacional-1.1.exe`](https://github.com/Patossaurus/frequencia-nacional-jogo/releases/download/v1.1/Frequencia-Nacional-1.1.exe) | nada: é só baixar e abrir |
-| **macOS** 12 ou mais novo | [`Frequencia-Nacional-1.1-macOS.zip`](https://github.com/Patossaurus/frequencia-nacional-jogo/releases/download/v1.1/Frequencia-Nacional-1.1-macOS.zip) | Mac com chip da Apple ou Intel |
+| **Windows** 10 ou 11 (64 bits) | [`Frequencia-Nacional-2.0.exe`](https://github.com/Patossaurus/frequencia-nacional-jogo/releases/download/v2.0/Frequencia-Nacional-2.0.exe) | nada: é só baixar e abrir |
+| **macOS** 12 ou mais novo | [`Frequencia-Nacional-2.0-macOS.zip`](https://github.com/Patossaurus/frequencia-nacional-jogo/releases/download/v2.0/Frequencia-Nacional-2.0-macOS.zip) | Mac com chip da Apple ou Intel |
 
 ### Windows
 1. Baixe o `.exe` e dê dois cliques. É um arquivo só, com o jogo inteiro dentro.
@@ -21,7 +21,7 @@ Você comanda uma organização secreta que começa com um transmissor velho num
 3. Na primeira vez, uma janelinha *"Sintonizando o transmissor…"* prepara o jogo por alguns segundos. Depois ele abre direto.
 
 O jogo fica em `%LOCALAPPDATA%\FrequenciaNacional`. Para desinstalar, apague essa pasta e o `.exe`.
-Prefere sem instalação? Na página de downloads há também `Frequencia-Nacional-1.1-Windows.zip`: extraia tudo e abra `Frequencia Nacional.exe`.
+Prefere sem instalação? Na página de downloads há também `Frequencia-Nacional-2.0-Windows.zip`: extraia tudo e abra `Frequencia Nacional.exe`.
 
 ### macOS
 1. Dê dois cliques no zip e abra **Frequência Nacional**.
@@ -29,19 +29,25 @@ Prefere sem instalação? Na página de downloads há também `Frequencia-Nacion
 
 ## Como se joga
 
-Dá para jogar só com o mouse. As teclas, para quem prefere:
+Dá para jogar só com o mouse.
+
+- **Nova história** é o jogo da versão 2. Ele pede só o ritmo (Rápido, Padrão ou Lento), e a Dona Cida ensina o resto.
+- **A triagem.** Os malotes de cartas chegam pelo elevador. Leia a pauta ("PROCURA-SE: TRABALHADORES") e carimbe só quem ela procura, antes que a carta saia da mesa. Carta para o Papai Noel não conta.
+- **Patentes.** Cada promoção traz um aparelho novo e abre um pedaço do mapa. O que ainda não abriu fica SEM SINAL.
+- **Partida livre** é o jogo da versão 1, com modos, organizações e comando à escolha.
 
 | Tecla | O que faz |
 |---|---|
+| **C** | as cartas e o malote |
 | **A / D / W / S** ou setas | olhar para os monitores e para a sala |
 | **Espaço** | pausar o tempo |
 | **1, 2, 3** | velocidade do tempo |
 | **F** | atender o telefone |
 | **Esc** | voltar; no mapa do Brasil, abre o intervalo (ajustes, salvar e sair) |
 
-![O mapa do Brasil em disputa](fotos/mapa.jpg)
-![A grade de programação de uma emissora](fotos/emissoras.jpg)
-![A Máquina de Influência](fotos/maquina.jpg)
+![A sala de controle, com Seu Nonato de visita](fotos/sala.jpg)
+![O Brasil abrindo por regiões](fotos/mapa.jpg)
+![O B.R.A.S.I.L. pede a palavra](fotos/brasil.jpg)
 
 ---
 
