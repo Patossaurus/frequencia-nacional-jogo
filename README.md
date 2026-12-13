@@ -14,7 +14,7 @@ Varginha, 1979. Uma carta sem assinatura oferece um emprego no subsolo de um sho
 |---|---|
 | **US$ 5** | o jogo, versão 2.0, para Windows 10 e 11 (64 bits) e macOS 12 ou mais novo |
 | **US$ 7,90** | o jogo, as 89 ilustrações, as 5 músicas e os 74 efeitos sonoros |
-| **US$ 9,90** | tudo isso e o projeto Unity 6 completo |
+| **US$ 19,90** | tudo isso e o projeto Unity 6 completo |
 
 <a href="https://patossaur.itch.io/frequencia-nacional"><img src="https://img.shields.io/badge/comprar%20no%20itch.io%20%C2%B7%20US%24%205-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Comprar no itch.io por US$ 5"></a>
 
