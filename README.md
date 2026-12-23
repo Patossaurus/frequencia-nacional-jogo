@@ -8,30 +8,15 @@ Varginha, 1979. An unsigned letter offers a job in the basement of a shopping ma
 
 ![Sorting: nine letters on the desk and the stamp coming down](fotos/triagem.jpg)
 
-## Buy
+## In development
 
-On sale on **[itch.io](https://patossaur.itch.io/frequencia-nacional)**, for Windows and Mac.
+Frequência Nacional is back in development. It is not for sale right now, and there is nothing to download for the moment.
 
-| You pay | You get |
-|---|---|
-| **$5** | the game, version 2.0, for Windows 10 and 11 (64-bit) and macOS 12 or newer |
-| **$7.90** | the game, the 89 illustrations, the 5 music tracks and the 74 sound effects |
-| **$19.90** | all of that and the full Unity 6 project |
+If you like the project, you can support the developer on **[itch.io](https://patossaur.itch.io/frequencia-nacional)**. The suggested value is $5 and it is completely optional. It is a way to support the work, not a purchase: it does not unlock a download.
 
-<a href="https://patossaur.itch.io/frequencia-nacional"><img src="https://img.shields.io/badge/buy%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Buy on itch.io for $5"></a>
+<a href="https://patossaur.itch.io/frequencia-nacional"><img src="https://img.shields.io/badge/support%20on%20itch.io%20%C2%B7%20%245-FFC83D?style=for-the-badge&logo=itchdotio&logoColor=120E14" alt="Support the developer on itch.io, suggested value $5"></a>
 
-The soundtrack is free, apart from the game: **[Frequência Nacional · free soundtrack](https://patossaur.itch.io/frequencia-nacional-trilha)**.
-
-### Windows
-1. Download the `.exe` from itch.io and double-click it. It's a single file with the whole game inside.
-2. If you see **"Windows protected your PC"**, click **More info › Run anyway**. The warning appears because the game doesn't carry a paid publisher certificate.
-3. The first time, a small *"Sintonizando o transmissor…"* (tuning the transmitter) window prepares the game for a few seconds. After that it opens straight away.
-
-The game lives in `%LOCALAPPDATA%\FrequenciaNacional`. To uninstall, delete that folder and the `.exe`.
-
-### macOS
-1. Download the zip from itch.io, double-click it and open **Frequência Nacional**.
-2. The first time, the Mac says it can't verify the developer. Click **OK**, go to **System Settings › Privacy & Security**, scroll down to the Frequência Nacional notice and click **Open Anyway**. From then on it opens straight away.
+The soundtrack is free: **[Frequência Nacional · free soundtrack](https://patossaur.itch.io/frequencia-nacional-trilha)**.
 
 ## How to play
 
